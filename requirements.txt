@@ -1,0 +1,4 @@
+faster-whisper>=0.10.1
+mutagen>=1.46.0
+tqdm>=4.66.0
+typer[all]>=0.12.3

@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual env
+.venv/
+
+# Editors
+.vscode/
+.idea/
+
+# Project outputs
+output/
+input/
+tmp/
+.demucs*/  # demucs temp or outputs

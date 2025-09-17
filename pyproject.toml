@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hungry-ghost-lyric-extraction"
+version = "0.1.0"
+description = "CLI to transcribe MP3s to Markdown lyrics using local ML (faster-whisper) with optional vocal separation."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Hungry Ghost", email = "devnull@example.com" }]
+dependencies = [
+  "faster-whisper>=0.10.1",
+  "mutagen>=1.46.0",
+  "tqdm>=4.66.0",
+  "typer[all]>=0.12.3"
+]
+
+[project.urls]
+Homepage = "https://example.com"
+Issues = "https://example.com/issues"
+
+[project.scripts]
+lyrics-extract = "lyric_extractor.cli:main"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+select = ["E", "F", "I", "UP", "ISC", "A", "B", "C4", "PIE", "PT", "Q", "RUF"]
+ignore = ["E501"]  # handled by black
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
+markers = [
+  "asr: tests requiring local models or audio samples (skipped by default)"
+]

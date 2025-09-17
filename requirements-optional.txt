@@ -1,0 +1,3 @@
+# Optional separation backend (heavy). Install only if you plan to use --vocal-separation.
+demucs>=4.0.0
+torch>=2.2.0
